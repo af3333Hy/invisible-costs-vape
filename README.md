@@ -9,6 +9,16 @@ A web page about one everyday object, a disposable vape, in four pages. A menu a
 3. **Use** – press the button to puff: the page flips black/white for a moment, smoke rises, a mood curve is drawn. When the battery is empty the vape is thrown away. After three, the thrown vapes pile up on the ground until the pile catches fire.
 4. **Thirty years** – one press is five years. Three miners dig on the left; on the right my face goes calm, tired, then gone. At the end two sides of the same fact can be asked for, one button each: a company boss and a nurse.
 
+## Where it started: the first version in colour
+
+![The first version, 11 October 2026](first_version_colour_2026-10-11/screenshot_first_version.png)
+
+The folder `first_version_colour_2026-10-11/` keeps my first version, exactly as it was on 11 October. It was one page with a pixel vape in bright colours: you click a part, it moves apart, and a card shows a fact. It can be run in the same way as the final site, from inside that folder.
+
+I changed it because I was not happy with it. When I compared it with the work of my classmates, mine looked too simple. The colours did not go together and had no artistic reason; I had only picked them so that the parts looked different. The whole page felt stiff. It showed facts, but it did not say anything.
+
+So I rebuilt it. I took the colour away and made the whole site black and white, so that the fire on page 3 is the only colour and means something. I added more steps: the story of how I started, what using it feels like, the pile that burns, and thirty years with the miners on one side and my own face on the other. I wanted the page to ask a question about the cost of the object, and not only to list its parts.
+
 ## Run it
 
 Open the folder with any local web server, for example:
