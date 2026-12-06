@@ -9,6 +9,8 @@ A web page about one everyday object, a disposable vape, in four pages. A menu a
 3. **Use** – press the button to puff: the page flips black/white for a moment, smoke rises, a mood curve is drawn. When the battery is empty the vape is thrown away. After three, the thrown vapes pile up on the ground until the pile catches fire.
 4. **Thirty years** – one press is five years. Three miners dig on the left; on the right my face goes calm, tired, then gone. At the end two sides of the same fact can be asked for, one button each: a company boss and a nurse.
 
+Video (56 s, the four pages): https://af3333hy.github.io/creattech_websites/assets/video/ct1_p0_final_56s.mp4
+
 ## Pictures
 
 Page 1, Start:
