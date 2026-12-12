@@ -10,6 +10,9 @@ A web page about one everyday object, a disposable vape, in four pages. A menu a
 4. **Thirty years** – one press is five years. Three miners dig on the left; on the right my face goes calm, tired, then gone. At the end two sides of the same fact can be asked for, one button each: a company boss and a nurse.
 
 Video (56 s, the four pages): https://af3333hy.github.io/creattech_websites/assets/video/ct1_p0_final_56s.mp4
+The same video is in this repository: [docs/p0_final_video_56s.mp4](docs/p0_final_video_56s.mp4)
+
+Blog for this project (week 4): [docs/blog_week04_project0.pdf](docs/blog_week04_project0.pdf), also on the website: https://af3333hy.github.io/creattech_websites/ (Creative Tech 1, Blog tab)
 
 ## Pictures
 
